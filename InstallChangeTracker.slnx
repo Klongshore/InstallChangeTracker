@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InstallChangeTracker.App/InstallChangeTracker.App.csproj" />
+    <Project Path="src/InstallChangeTracker.Core/InstallChangeTracker.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InstallChangeTracker.Core.Tests/InstallChangeTracker.Core.Tests.csproj" />
+  </Folder>
+</Solution>
